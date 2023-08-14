@@ -1,6 +1,6 @@
 # Week 2 Todolist
 
-- [ ] complete
+- [x] complete
 
 ## Learning Tasks
 
@@ -12,7 +12,7 @@
 
 - [x] Learn about and set up a slack channel - add all your team members and tutor
 
-- [ ] Make a list of the tools, knowledge and skills you will need to complete your project and assign tasks to each team member to research and learn. This might include learning about a new product, service, language, application, system or algorithm.
+- [x] Make a list of the tools, knowledge and skills you will need to complete your project and assign tasks to each team member to research and learn. This might include learning about a new product, service, language, application, system or algorithm.
 
 ## Group Allocation
 
@@ -23,7 +23,7 @@
 ### Group Contract:
 
 - [x] Submit the Group Contract to canvas (Canvas>Assignments>Group Contract W2_5 and Deed poll).
-- [ ] Set up a page containing the contract on your project wiki site
+- [x] Set up a page containing the contract on your project wiki site
 
 ### Deed Poll
 
@@ -35,13 +35,13 @@
 
 - [x] Use the scope statement template to record your negotiated or refined scope with your client.
 
-- [ ] Please sign off the scope statement and submit it to Canvas (Canvas>Assignments>Project Scope Statement).
+- [x] Please sign off the scope statement and submit it to Canvas (Canvas>Assignments>Project Scope Statement).
 
 ## Meeting with Client
 
 - [x] Contact your client and schedule the weekly client meetings ASAP as the meeting time is subject to client's availability. The minutes of all the meeting should be documented and included on your Bitbucket site
 
-- [ ] Elicited initial user stories based on requirements discussed with your client.
+- [x] Elicited initial user stories based on requirements discussed with your client.
 
   - Note: in the bitbucket, your minutes should be recorded in the .md format.
 
