@@ -1,0 +1,9 @@
+# Extreme Programming (XP)
+
+Extreme programming (XP) is a paradigm based on four principles believed to underlie software development, and then taken respectively to their ‘extremes’. The first principle is the importance of communication between the customer and team, or ‘Listening’. The client specifies how the system should work via descriptions of how the system may operate – user stories, and helps the team formulate functional tests to test the overall end-to-end behaviour of the system with respect to client expectations of how it should behave.
+
+The second principle is the significance of iterative design and development – in contrast to structured approaches where the entire program is designed with potential future functionality and generality in mind, in XP the program is built to meet immediate needs and should not be cluttered by unnecessary complexity from speculative features, and as requirements shift, iterative design and development is employed. This rapid loop of acquiring new specifications and needs from the client, designing, developing, and testing makes up agile programming more generally.
+
+The third principle is the importance of cooperative and fast-paced coding driven alongside unit testing, and the fourth principle is the importance of driving the development cycle with testing – unit testing on the programmers’ part, functional testing on the tester’s part, and then the rapid integration of corrections and changes.
+
+To allow effective team cooperation across this cycle, the team should flexibly assume roles – a manager to handle logistics and inter-team communications, a tracker interfacing between the programmers and other team members and taking necessary actions in response, programmers, testers, and a doomsayer to provide necessary critical feedback on team progress.
