@@ -16,6 +16,19 @@ The meeting minutes and assessable content required by the university for each w
 
 [Extreme Programming Summary](https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%202/Extreme%20Programming)
 
+[Group Contract]
+
+[Scope Statement]
+
+### Week 3
+
+[Week 3 todolist](https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%203/todolist)
+
+[Client Meeting Minutes](https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%203/Client%20Meeting)
+
+[Group Meeting Minutes](https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%203/Group%20Meeting)
+
+[Tutorial Meeting Minutes](https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%203/Tutorial%20Meeting)
 
 ## Code
 
