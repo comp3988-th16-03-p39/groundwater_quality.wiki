@@ -29,7 +29,7 @@
 
 ## Tools
 
-- [ ] Bitbucket and slack are the key tools that will be used throughout the semester. You must use these tools, however, you are welcome to use other tools alongside them for group processes and project work - e.g. tool as required by your project or client, tools for managing user stories, group management - Zoom/Skype for online meetings, google drive for collaborating on documents, trello, jira...etc.
+- [x] Bitbucket and slack are the key tools that will be used throughout the semester. You must use these tools, however, you are welcome to use other tools alongside them for group processes and project work - e.g. tool as required by your project or client, tools for managing user stories, group management - Zoom/Skype for online meetings, google drive for collaborating on documents, trello, jira...etc.
 
 ## Assignments
 

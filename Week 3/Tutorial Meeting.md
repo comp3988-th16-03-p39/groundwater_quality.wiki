@@ -9,7 +9,7 @@
 | Date         | 17/08/2023                                                   |
 | Time         | 4:00-6:00pm                                                  |
 | Attendess    | Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li             |
-| Absent       | ...                                                          |
+| Absent       |                                                              |
 
 <table>
     <thead> 
@@ -65,9 +65,9 @@
             <td> 5 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> All items on Week 3 todolist should be completed before next tutorial meeting. </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
         </tr>
     </tbody>
 </table>
