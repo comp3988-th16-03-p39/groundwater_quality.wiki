@@ -10,11 +10,11 @@
 
 ## Task
 
-- [ ] Submit Group Contract, Deed Poll, Scope Statement, and Presentation Slides on Canvas.
-- [ ] Deliver your Week3 Project Plan & Roles Allocation Presentation during the Week3 Tutorial.
-- [ ] Switch XP roles and determine responsibilities.
-- [ ] Discuss the issues proposed by the client in the last client meeting and the corresponding solutions.
-- [ ] Manage your bitbucket site and wiki page
+- [x] Submit Group Contract, Deed Poll, Scope Statement, and Presentation Slides on Canvas.
+- [x] Deliver your Week3 Project Plan & Roles Allocation Presentation during the Week3 Tutorial.
+- [x] Switch XP roles and determine responsibilities.
+- [x] Discuss the issues proposed by the client in the last client meeting and the corresponding solutions.
+- [x] Manage your bitbucket site and wiki page
   - At least 4 meeting minutes per week (for 2 group meeting, 1 tutor meeting and 1 client meeting) and they should be in .md format.
   - Project development documents
 
@@ -25,7 +25,7 @@
 
 ## Knowing your Stakeholders
 
-- [ ] Throughout your project, some of you may be introduced to new people. It is important to keep track of who they are, their role in the project, their interest in the project, and their influence in the project to be able to know how to address their needs and wants.
+- [x] Throughout your project, some of you may be introduced to new people. It is important to keep track of who they are, their role in the project, their interest in the project, and their influence in the project to be able to know how to address their needs and wants.
 
 ## Tools
 
@@ -34,5 +34,3 @@
 ## Assignments
 
 - [ ] Prepare for Week4 Progressive Report.
-  - Details and requirements of the first progressive report can be accessed from the Assignment page on Canvas.
-  - Week4 Progressive Report Template
