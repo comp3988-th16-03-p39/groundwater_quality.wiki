@@ -42,7 +42,7 @@
             <td> What needs to be completed before the next meeting? </td>
             <td> Before the next meeting we need to find potential datasets that contain measurements of groundwater.   </td>
             <td> We need to record the number of datapoints, number of parameter and duration of data for each dataset. After finding suitable datasets we are to share then in the slack channel </td>
-            <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
+            <td> Nihar Makadia, Matthew Qu, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
     </tbody>
