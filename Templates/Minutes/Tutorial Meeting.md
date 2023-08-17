@@ -1,15 +1,15 @@
 # Tutorial Meeting Minutes
 
-| Week Number  | ...                                                                  |
-| ------------ | -------------------------------------------------------------------- |
-| Project Name | P39 – Ground water quality management using machine learning         |
-| Facilitator  | ...                                                                  |
-| Prepared By  | ...                                                                  |
-| Mode         | Online - Zoom / In Person                                            |
-| Date         | ...                                                                  |
-| Time         | ...                                                                  |
-| Attendess    | Hossein Moeinzadeh, Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li |
-| Absent       | ...                                                                  |
+| Week Number  | ...                                                          |
+| ------------ | ------------------------------------------------------------ |
+| Project Name | P39 – Ground water quality management using machine learning |
+| Facilitator  | ...                                                          |
+| Prepared By  | ...                                                          |
+| Mode         | In Person                                                    |
+| Date         | ...                                                          |
+| Time         | 4:00-6:00pm                                                  |
+| Attendess    | Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li             |
+| Absent       | ...                                                          |
 
 <table>
     <thead> 
