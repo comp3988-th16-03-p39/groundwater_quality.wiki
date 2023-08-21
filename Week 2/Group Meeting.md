@@ -6,8 +6,8 @@
 | Facilitator  | Matthew Qu                                                   |
 | Prepared By  | Nihar Makadia                                                |
 | Mode         | Online - Zoom                                                |
-| Date         | Monday 14/08                                                 |
-| Time         | 8:30pm                                                       |
+| Date         | Friday 11/08                                                 |
+| Time         | 3:30pm                                                       |
 | Attendess    | Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li             |
 | Absent       |                                                              |
 
@@ -25,9 +25,7 @@
             <td> 1 </td>
             <td> What has been completed? </td>
             <td> 
-                Completed deed poll.
                 Completed group contract and deed polls.
-                Completed project scope.
             </td>
             <td>  </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
@@ -36,8 +34,8 @@
         <tr>
             <td> 2 </td>
             <td> What is in progress? </td>
-            <td> Creation of slides for Week 3 group presentation </td>
-            <td> Finish slides before presentation on Thursday </td>
+            <td> The creation of project scope statement and slides for Week 3 group presentation </td>
+            <td> Understand the project and complete the project scope statement and the presentation slides by Monday 14/07/2023 </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
@@ -52,8 +50,8 @@
         <tr>
             <td> 6 </td>
             <td> What needs to be completed before the next meeting? </td>
-            <td> Create a list of new tools, knowledge and skills needed to complete the project </td>
-            <td> Each member should recommend at least one new tool, knowledge or skill that can help the project.  </td>
+            <td> Initial meeting with the client. </td>
+            <td> Need to contact the client and re-organise a meeting as soon as possible to understand the project.  </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
