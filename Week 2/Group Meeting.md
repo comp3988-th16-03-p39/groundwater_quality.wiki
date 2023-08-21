@@ -4,7 +4,7 @@
 | ------------ | ------------------------------------------------------------ |
 | Project Name | P39 – Ground water quality management using machine learning |
 | Facilitator  | Matthew Qu                                                   |
-| Prepared By  | Nihar Makadia                                                |
+| Prepared By  | Nihar Makaida and Matthew Qu                                 |
 | Mode         | Online - Zoom                                                |
 | Date         | Friday 11/08                                                 |
 | Time         | 3:30 - 4:30pm                                                       |
