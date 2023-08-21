@@ -1,4 +1,4 @@
-## Week 2 - Meeting minutes 14/08/23
+## Week 3 - Meeting minutes 14/08/23
 
 ### Attendance:
 

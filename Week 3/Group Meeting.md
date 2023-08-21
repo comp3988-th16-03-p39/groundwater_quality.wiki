@@ -1,6 +1,6 @@
 # Group Meeting Minutes
 
-| Week Number  | 2                                                            |
+| Week Number  | 3                                                            |
 | ------------ | ------------------------------------------------------------ |
 | Project Name | P39 – Ground water quality management using machine learning |
 | Facilitator  | Matthew Qu                                                   |
