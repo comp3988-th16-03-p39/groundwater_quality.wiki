@@ -53,7 +53,7 @@
             <td> What needs to be completed before the next meeting? </td>
             <td> finding datasets containing information about groundwater quality. </td>
             <td> Search through the internet and submit suitable datasets on Slack with their description.  </td>
-            <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
+            <td> Nihar Makaida, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
         <tr>
