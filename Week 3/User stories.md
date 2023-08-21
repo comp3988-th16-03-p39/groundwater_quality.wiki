@@ -11,8 +11,8 @@ A environmental regulator at a government agency wants a time-efficient and accu
 
 
 User Tasks:
-- Gather groundwater quality data 
-- Clean missing values, outliers and inconsisitencies in the dataset
-- Choose relevant features from the dataset
-- Apply the Machine Learning Algorithm
-- Interpret the results
+- [ ] Gather groundwater quality data 
+- [ ] Clean missing values, outliers and inconsisitencies in the dataset
+- [ ] Choose relevant features from the dataset
+- [ ] Apply the Machine Learning Algorithm
+- [ ] Interpret the results
