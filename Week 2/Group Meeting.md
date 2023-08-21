@@ -55,13 +55,5 @@
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
-        <tr>
-            <td>  </td>
-            <td>  </td>
-            <td> User stories </td>
-            <td> Need to elicit user stories with specific user tasks that user must perform with the project </td>
-            <td> Matthew Qu </td>
-            <td>  </td>
-        </tr>
     </tbody>
 </table>

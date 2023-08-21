@@ -25,7 +25,6 @@
             <td> 1 </td>
             <td> What has been completed? </td>
             <td> 
-                Completed deed poll.
                 Completed group contract and deed polls.
                 Completed project scope.
             </td>
@@ -37,7 +36,7 @@
             <td> 2 </td>
             <td> What is in progress? </td>
             <td> Creation of slides for Week 3 group presentation </td>
-            <td> Finish slides before presentation on Thursday </td>
+            <td> Finish slides by midnight and prepare for the presentation on Thursday </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
@@ -52,9 +51,17 @@
         <tr>
             <td> 4 </td>
             <td> What needs to be completed before the next meeting? </td>
-            <td> Create a list of new tools, knowledge and skills needed to complete the project </td>
-            <td> Each member should recommend at least one new tool, knowledge or skill that can help the project.  </td>
+            <td> finding datasets containing information about groundwater quality. </td>
+            <td> Search through the internet and submit suitable datasets on Slack with their description.  </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
+            <td>  </td>
+        </tr>
+        <tr>
+            <td>  </td>
+            <td>  </td>
+            <td> User stories </td>
+            <td> Need to elicit user stories with specific user tasks that user must perform with the project </td>
+            <td> Matthew Qu </td>
             <td>  </td>
         </tr>
     </tbody>
