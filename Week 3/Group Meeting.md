@@ -7,7 +7,7 @@
 | Prepared By  | Nihar Makadia                                                |
 | Mode         | Online - Zoom                                                |
 | Date         | Monday 14/08                                                 |
-| Time         | 8:30pm                                                       |
+| Time         | 8:30 - 10:30pm                                                       |
 | Attendess    | Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li             |
 | Absent       |                                                              |
 
@@ -42,7 +42,7 @@
             <td>  </td>
         </tr>
         <tr>
-            <td> 5 </td>
+            <td> 3 </td>
             <td> Reminders </td>
             <td> Set up pages containing minutes, group contacts and other key documents on the wiki. </td>
             <td>  </td>
@@ -50,7 +50,7 @@
             <td>  </td>
         </tr>
         <tr>
-            <td> 6 </td>
+            <td> 4 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> Create a list of new tools, knowledge and skills needed to complete the project </td>
             <td> Each member should recommend at least one new tool, knowledge or skill that can help the project.  </td>

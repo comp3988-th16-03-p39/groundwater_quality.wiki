@@ -7,7 +7,7 @@
 | Prepared By  | Nihar Makadia                                                |
 | Mode         | Online - Zoom                                                |
 | Date         | Monday 14/08                                                 |
-| Time         | 4:30pm                                                       |
+| Time         | 4:30 - 5:30pm                                                       |
 | Attendess    | Hossein Moeinzadeh, Nihar Makaida, Matthew Qu, Jason Wang,   |
 | Absent       | Andrew Li                                                    |
 

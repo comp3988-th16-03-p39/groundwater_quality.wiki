@@ -38,7 +38,7 @@
             <td> </td>
         </tr>
         <tr>
-            <td> 5 </td>
+            <td> 3 </td>
             <td> Reminders </td>
             <td> Prepare introduction slides for meeting with Supervisor </td>
             <td> ... </td>
@@ -46,7 +46,7 @@
             <td>  </td>
         </tr>
         <tr>
-            <td> 6 </td>
+            <td> 4 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> Become familiar with the Bitbucket interface. </td>
             <td> Try to clone git repository to local directory. </td>
