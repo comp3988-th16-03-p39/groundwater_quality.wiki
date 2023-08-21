@@ -53,7 +53,7 @@
             <td> 6 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> Create a list of new tools, knowledge and skills needed to complete the project </td>
-            <td> Each member should recommend atleast one new tool, knowledge or skill that can help the project.  </td>
+            <td> Each member should recommend at least one new tool, knowledge or skill that can help the project.  </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
             <td>  </td>
         </tr>
