@@ -46,7 +46,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 5 </td>
+            <td> 4 </td>
             <td> Reminders </td>
             <td> Finalize looking for the datasets. Create slides documenting the progress. </td>
             <td> ... </td>
@@ -54,7 +54,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 6 </td>
+            <td> 5 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> Summarizing collected datasets. Create the slides to the client. </td>
             <td> ... </td>
