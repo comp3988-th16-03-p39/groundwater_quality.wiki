@@ -5,6 +5,7 @@
 The meeting minutes and assessable content required by the university for each week is stored under the folder for each week.
 
 [User Stories] (https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%203/User%20stories)
+[Client Meeting Summary](https://bitbucket.org/comp3988-th16-03-p39/groundwater_quality/wiki/Week%202/Client%20Meeting%20Summary)
 
 ### Week 2
 
