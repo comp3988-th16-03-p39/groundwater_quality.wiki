@@ -1,13 +1,5 @@
 # Week 3 Todolist
 
-## UG Capstone Lab Routine
-
-- [ ] Plan the agenda
-- [ ] Work on allocated tasks - carefully documenting progress (and/or creating any relevant wiki pages) and outcomes.
-- [ ] Review progress in this lab
-- [ ] Plan the work to be completed by the next lab.
-- [ ] Address issues.
-
 ## Task
 
 - [x] Submit Group Contract, Deed Poll, Scope Statement, and Presentation Slides on Canvas.
@@ -20,7 +12,7 @@
 
 ## Your Client, Product, and User Stories
 
-- [ ] As you proceed to elicit user stories, think about how each user story meets the needs of the customer and the product or deliverable they want you to produce.
+- [x] As you proceed to elicit user stories, think about how each user story meets the needs of the customer and the product or deliverable they want you to produce.
 - [ ] For each story, write acceptance criteria (conditions that your product must satisfy to be accepted by the client) that should be used to validate and test the user stories once implemented.
 
 ## Knowing your Stakeholders
@@ -33,4 +25,4 @@
 
 ## Assignments
 
-- [ ] Prepare for Week4 Progressive Report.
+- [x] Prepare for Week4 Progressive Report.
