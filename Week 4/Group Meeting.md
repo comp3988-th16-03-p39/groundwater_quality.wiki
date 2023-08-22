@@ -46,14 +46,6 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 4 </td>
-            <td> What needs improvement? </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-        </tr>
-        <tr>
             <td> 5 </td>
             <td> Reminders </td>
             <td> Finalize looking for the datasets. Create slides documenting the progress. </td>
@@ -67,14 +59,6 @@
             <td> Summarizing collected datasets. Create the slides to the client. </td>
             <td> ... </td>
             <td> Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li </td>
-            <td> ... </td>
-        </tr>
-        <tr>
-            <td> 7 </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
             <td> ... </td>
         </tr>
     </tbody>
