@@ -23,50 +23,34 @@
     <tbody>
         <tr>
             <td> 1 </td>
-            <td> What is in progress? </td>
+            <td> Mistakes/overlooks occurred in the meeting </td>
+            <td> Matthew forgot about the meeting and arrived 15 minutes late </td>
+            <td> Make sure to attend on time, members also should remind each other. </td>
+            <td> Matthew </td>
             <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
+        </tr>
+        <tr>
+            <td>  </td>
+            <td>  </td>
+            <td> Underprepared presentation. Our client expected us to present our weekly progress during the meeting, however, we did not prepare any presentation slides which led to an unclear and ineffective progress report </td>
+            <td> Prepare presentation slides which detail our weekly progress </td>
+            <td> Matthew, Andrew, Jason, Nihar </td>
             <td> ... </td>
         </tr>
         <tr>
             <td> 2 </td>
-            <td> What is working well? </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
+            <td> What needs improvement? </td>
+            <td> Communication </td>
+            <td> Misunderstanding of clients' requirements clarified in this meeting. We need to summarise each dataset in detail, such as how many chemical parameters, groundwater samples, etc. rather then a brief overview on roughly how many data points were in it. </td>
+            <td> Matthew, Andrew, Jason, Nihar </td>
             <td> ... </td>
         </tr>
         <tr>
             <td> 3 </td>
-            <td> What needs improvement? </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-        </tr>
-        <tr>
-            <td> 4 </td>
-            <td> Reminders </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-        </tr>
-        <tr>
-            <td> 5 </td>
             <td> What needs to be completed before the next meeting? </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-        </tr>
-        <tr>
-            <td> 6 </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
+            <td> Presentation slides that details our findings, and details the datasets that we found</td>
+            <td> prepare a powerpoint slide </td>
+            <td> Matthew, Andrew, Jason, Nihar </td>
             <td> ... </td>
         </tr>
     </tbody>
