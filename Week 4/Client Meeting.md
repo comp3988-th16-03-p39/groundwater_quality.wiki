@@ -3,12 +3,12 @@
 | Week Number  | ...                                                                  |
 | ------------ | -------------------------------------------------------------------- |
 | Project Name | P39 – Ground water quality management using machine learning         |
-| Facilitator  | ...                                                                  |
-| Prepared By  | ...                                                                  |
+| Facilitator  | Andrew Li                                                                 |
+| Prepared By  | Matthew Qu                                                                |
 | Mode         | Online - Zoom / In Person                                            |
 | Date         | ...                                                                  |
 | Time         | ...                                                                  |
-| Attendess    | Hossein Moeinzadeh, Nihar Makaida, Matthew Qu, Jason Wang, Andrew Li |
+| Attendess    | Hossein Moeinzadeh, Matthew Qu, Jason Wang, Andrew Li |
 | Absent       | ...                                                                  |
 
 <table>
