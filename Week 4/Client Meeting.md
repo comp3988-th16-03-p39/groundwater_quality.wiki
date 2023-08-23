@@ -23,14 +23,6 @@
     <tbody>
         <tr>
             <td> 1 </td>
-            <td> What has been completed? </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-            <td> ... </td>
-        </tr>
-        <tr>
-            <td> 2 </td>
             <td> What is in progress? </td>
             <td> ... </td>
             <td> ... </td>
@@ -38,7 +30,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 3 </td>
+            <td> 2 </td>
             <td> What is working well? </td>
             <td> ... </td>
             <td> ... </td>
@@ -46,7 +38,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 4 </td>
+            <td> 3 </td>
             <td> What needs improvement? </td>
             <td> ... </td>
             <td> ... </td>
@@ -54,7 +46,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 5 </td>
+            <td> 4 </td>
             <td> Reminders </td>
             <td> ... </td>
             <td> ... </td>
@@ -62,7 +54,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 6 </td>
+            <td> 5 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> ... </td>
             <td> ... </td>
@@ -70,7 +62,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 7 </td>
+            <td> 6 </td>
             <td> ... </td>
             <td> ... </td>
             <td> ... </td>
