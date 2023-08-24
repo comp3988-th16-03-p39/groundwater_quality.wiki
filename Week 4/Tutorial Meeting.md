@@ -31,14 +31,14 @@
         </tr>
         <tr>
             <td>  </td>
-            <td> What is in progress? </td>
+            <td>  </td>
             <td> Client progress presentation slides </td>
             <td> Make presentation slides that summarises our findings on the datasets. </td>
             <td> Andrew, Jason, Matthew, Nihar </td>
             <td> ... </td>
         </tr>
         <tr>
-            <td> 3 </td>
+            <td> 2 </td>
             <td> What needs to be improved? </td>
             <td> Members are not familiar with tools such as pandas and excel </td>
             <td> Continue to use these tools to gain familiarity </td>
@@ -46,7 +46,7 @@
             <td> ... </td>
         </tr>
         <tr>
-            <td> 4 </td>
+            <td> 3 </td>
             <td> What needs to be completed before the next meeting? </td>
             <td> Datasets summary and client presentation. </td>
             <td> ... </td>
