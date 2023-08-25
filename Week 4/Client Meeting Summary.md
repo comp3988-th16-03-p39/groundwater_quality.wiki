@@ -18,6 +18,7 @@ Meeting:
 - Create a uml diagram, create rules
 - OOB programming is a plus
 - Write code to clean the data. Start now!
+- Use different methods to clean. For example, for missing values or outliers, we can remove the line, or put NaN, replace with mean, etc.
 - Write code in a way that works for different datasets.
 - Push your code to github. We will go through line by line in the next client meeting.
 - Write testcases for some functions to see if it is working.
